@@ -1,5 +1,3 @@
-# Some Useful Websites
-
 <details><summary><h2>Financial : </h2></summary>
 	
 - https://www.chrislross.com/PPPConverter/    (Purchasing Power Parity Calculator to compare Money/Salary of 2 Countries)
